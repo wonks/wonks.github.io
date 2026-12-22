@@ -10,7 +10,8 @@
   left: 0;
   display: flex;
   justify-content: space-between;
-  padding: 0 max(18px, calc((100% - #{$content-width}) / 2));
+  // Let the browser evaluate max() instead of GitHub Pages' Ruby Sass.
+  padding: 0 unquote("max(18px, (100% - #{$content-width}) / 2)");
   background: url("../images/holiday-wire.svg") center top / 100% 8px no-repeat;
   pointer-events: none;
 
