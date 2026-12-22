@@ -21,4 +21,12 @@
 
   </div>
 
+  {% if site.holiday_lights %}
+    <div class="holiday-lights" aria-hidden="true">
+      {%- for bulb in (1..16) %}
+        <span></span>
+      {%- endfor %}
+    </div>
+  {% endif %}
+
 </header>

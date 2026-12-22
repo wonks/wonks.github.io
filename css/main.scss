@@ -262,6 +262,10 @@ iframe {
   "syntax-highlighting"
 ;
 
+{% if site.holiday_lights %}
+@import "holiday-lights";
+{% endif %}
+
 // =============================================================================
 // Override styles (must come after imports to take precedence)
 // =============================================================================
